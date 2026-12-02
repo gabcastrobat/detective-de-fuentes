@@ -79,6 +79,7 @@ public/        manifest, íconos e imágenes de fuentes
 
 ## Publicar
 
+- **GitHub Pages:** cada push a `main` corre las pruebas, compila y publica en https://gabcastrobat.github.io/detective-de-fuentes/ ([`.github/workflows/pages.yml`](.github/workflows/pages.yml)). Si las pruebas fallan, no se publica.
 - La app es estática: el contenido de `dist/` se puede publicar en cualquier hosting estático, incluso en una subcarpeta.
 - **Necesita HTTPS** para funcionar sin conexión y poder instalarse.
 - El servidor de sincronización es opcional; ver [server/README.md](server/README.md), incluida la nota sobre la Ley 1581 de 2012.
