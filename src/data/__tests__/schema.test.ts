@@ -8,9 +8,9 @@ const expIds = new Set(expedientes.map((e) => e.id));
 const campos = (raw: unknown) => validarItem(raw, expIds).map((e) => e.campo);
 
 describe('banco semilla', () => {
-  it('carga los 9 ítems sin errores', () => {
+  it('carga todo el banco sin errores', () => {
     expect(erroresBanco).toEqual([]);
-    expect(banco).toHaveLength(9);
+    expect(banco.length).toBeGreaterThanOrEqual(9); // crecerá cuando el equipo agregue preguntas
   });
 
   it('tiene D1, D2 y D3 para cada competencia (diagnóstico)', () => {
