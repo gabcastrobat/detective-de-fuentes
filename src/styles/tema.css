@@ -243,6 +243,8 @@ summary { cursor: pointer; color: var(--ambar); font-weight: 700; padding: 0.5re
 .tabla-panel th, .tabla-panel td { padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--borde); text-align: left; vertical-align: top; white-space: nowrap; }
 .tabla-panel thead th { background: var(--superficie-2); color: var(--texto-suave); font-size: 0.8rem; }
 .tabla-panel tbody th { position: sticky; left: 0; background: var(--fondo); font-weight: 400; }
+/* En celulares la columna fija tapaba las de % al desplazar: ahí se desplaza con el resto. */
+@media (max-width: 479px) { .tabla-panel tbody th { position: static; } }
 .tabla-panel small { display: block; color: var(--texto-suave); font-size: 0.75rem; }
 .tabla-panel__codigo { font-weight: 700; color: var(--texto); }
 .acierto-alto { color: var(--ok); }

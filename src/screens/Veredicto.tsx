@@ -5,12 +5,8 @@ import { DIVISIONES } from '../data/schema';
 import { Fuente } from '../components/sources/Fuente';
 import { INSIGNIAS } from '../engine/badges';
 import { CASOS_PARA_JEFE } from '../engine/jefe';
+import { sinPrefijo } from '../components/texto';
 
-/** "Pista 1: fíjate en…" → "Fíjate en…" */
-const sinPrefijo = (p: string) => {
-  const s = p.replace(/^Pista \d+:\s*/i, '');
-  return s.charAt(0).toUpperCase() + s.slice(1);
-};
 
 export default function Veredicto() {
   const { estado, item, verExplicacion, siguiente } = useJuego();

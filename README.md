@@ -7,6 +7,7 @@ y responde una pregunta tipo Saber 11. El juego se adapta a su nivel y registra 
 Proyecto del semillero **ELITE**, Ingeniería de Sistemas, Universidad Mariana, para la I.E. Pedro León Torres (Yacuanquer, Nariño).
 
 > La especificación completa está en [SPEC.md](SPEC.md). Las notas técnicas para quien programe están en [CLAUDE.md](CLAUDE.md).
+> Para ver cómo se usa en una clase, con capturas reales, lee la **[situación simulada](docs/situacion-simulada.md)**.
 
 ## Qué hace
 
