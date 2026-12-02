@@ -1,0 +1,97 @@
+[
+  {
+    "id": "IAP-D1-001",
+    "competencia": "IAP",
+    "dificultad": 1,
+    "expediente": "participacion-ciudadana",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "testimonios",
+      "titulo": "¿Celulares en clase? Opiniones en la asamblea escolar",
+      "contenido": null,
+      "datos": [
+        { "actor": "Rectora", "cita": "Si prohibimos el celular en clase, los estudiantes se concentran más." },
+        { "actor": "Estudiante de grado 11", "cita": "En mi vereda no hay biblioteca; el celular es mi única forma de consultar las tareas." },
+        { "actor": "Madre de familia", "cita": "Mi hija viaja una hora en bus. Necesito poder comunicarme con ella si pasa algo." }
+      ],
+      "imagen": null,
+      "referencia": "Situación ficticia con fines educativos"
+    },
+    "enunciado": "¿Qué razón da la madre de familia para que se permita el celular?",
+    "opciones": [
+      { "id": "A", "texto": "Que el celular distrae y baja la concentración", "porQueNo": "No: eso lo dice la rectora, y es un argumento para prohibirlo." },
+      { "id": "B", "texto": "La seguridad y la comunicación con su hija durante el trayecto", "porQueNo": null },
+      { "id": "C", "texto": "Que el celular es la única forma de consultar información para estudiar", "porQueNo": "No: ese es el argumento del estudiante, que habla de la falta de biblioteca." },
+      { "id": "D", "texto": "Que el colegio debería entregar celulares a todos", "porQueNo": "No: ninguna de las personas propone eso." }
+    ],
+    "correcta": "B",
+    "explicacion": "La madre habla del viaje en bus y de poder comunicarse “si pasa algo”: su preocupación es la seguridad de su hija.",
+    "pistas": [
+      "Pista 1: lee solo la tarjeta de la madre. Ignora por ahora a los demás.",
+      "Pista 2: ¿qué situación menciona ella que no menciona nadie más?"
+    ],
+    "validadoPorDocente": false
+  },
+  {
+    "id": "IAP-D2-001",
+    "competencia": "IAP",
+    "dificultad": 2,
+    "expediente": "territorio-ambiente",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "testimonios",
+      "titulo": "Proyecto minero en el municipio",
+      "contenido": null,
+      "datos": [
+        { "actor": "Gerente de la empresa minera", "cita": "El proyecto traerá 300 empleos y regalías para el municipio." },
+        { "actor": "Líder de la junta de acción comunal", "cita": "Si contaminan la quebrada, nos quedamos sin agua para los cultivos y el ganado." },
+        { "actor": "Alcalde", "cita": "Necesitamos los recursos, pero haremos una consulta con la comunidad." }
+      ],
+      "imagen": null,
+      "referencia": "Situación ficticia con fines educativos"
+    },
+    "enunciado": "¿Qué preocupación defiende principalmente el líder comunal?",
+    "opciones": [
+      { "id": "A", "texto": "Aumentar los ingresos del municipio", "porQueNo": "No: ese es el argumento de la empresa y, en parte, del alcalde." },
+      { "id": "B", "texto": "Proteger el agua de la que depende la economía campesina", "porQueNo": null },
+      { "id": "C", "texto": "Impedir cualquier tipo de desarrollo económico", "porQueNo": "No: su testimonio no rechaza el desarrollo; se enfoca en el agua." },
+      { "id": "D", "texto": "Garantizar que se haga una consulta", "porQueNo": "No: eso lo propone el alcalde." }
+    ],
+    "correcta": "B",
+    "explicacion": "El líder comunal conecta la posible contaminación de la quebrada con la pérdida del agua para cultivos y ganado: defiende el recurso del que vive la comunidad campesina.",
+    "pistas": [
+      "Pista 1: identifica qué recurso nombra el líder y para qué lo usa la comunidad.",
+      "Pista 2: cuidado con las opciones que exageran lo que alguien dijo. ¿El líder dice que no quiere ningún proyecto?"
+    ],
+    "validadoPorDocente": false
+  },
+  {
+    "id": "IAP-D3-001",
+    "competencia": "IAP",
+    "dificultad": 3,
+    "expediente": "territorio-ambiente",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "texto",
+      "titulo": "Columna de opinión: “El campo se queda solo”",
+      "contenido": "El campo colombiano se está quedando vacío porque los jóvenes ya no quieren trabajar. Prefieren irse a la ciudad a buscar la vida fácil. Si tuvieran disciplina, se quedarían a cultivar la tierra de sus padres.",
+      "datos": null,
+      "imagen": null,
+      "referencia": "Texto ficticio con fines educativos"
+    },
+    "enunciado": "¿Qué supuesto, presentado sin pruebas, sostiene el argumento del autor?",
+    "opciones": [
+      { "id": "A", "texto": "Que en el campo todavía viven muchos jóvenes", "porQueNo": "No: el autor afirma lo contrario, que el campo se está quedando vacío." },
+      { "id": "B", "texto": "Que en la ciudad es difícil conseguir empleo", "porQueNo": "No: el autor da a entender lo opuesto, pues habla de la “vida fácil” en la ciudad." },
+      { "id": "C", "texto": "Que los padres no quieren que sus hijos se queden en la finca", "porQueNo": "No: el texto no dice nada sobre lo que quieren los padres." },
+      { "id": "D", "texto": "Que los jóvenes se van por falta de voluntad, y no por razones como los ingresos, el acceso a la tierra o a la educación", "porQueNo": null }
+    ],
+    "correcta": "D",
+    "explicacion": "El autor explica la migración solo con la actitud de los jóvenes (“no quieren trabajar”, “falta de disciplina”) y no considera otras causas posibles. Ese es un supuesto: algo que da por cierto sin demostrarlo.",
+    "pistas": [
+      "Pista 1: un supuesto es una idea que el autor da por cierta sin probarla. Busca las palabras que describen a los jóvenes.",
+      "Pista 2: ¿qué otras causas podrían explicar que un joven se vaya del campo? ¿El autor las menciona?"
+    ],
+    "validadoPorDocente": false
+  }
+]

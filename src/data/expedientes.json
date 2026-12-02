@@ -1,0 +1,30 @@
+[
+  {
+    "id": "constitucion-1991",
+    "titulo": "Expediente Constitución",
+    "descripcion": "Derechos, mecanismos de protección y organización del Estado en la Constitución de 1991.",
+    "orden": 1,
+    "desbloqueadoAlInicio": true
+  },
+  {
+    "id": "territorio-ambiente",
+    "titulo": "Expediente Territorio",
+    "descripcion": "Usos del suelo, recursos naturales y conflictos por el territorio.",
+    "orden": 2,
+    "desbloqueadoAlInicio": true
+  },
+  {
+    "id": "participacion-ciudadana",
+    "titulo": "Expediente Participación",
+    "descripcion": "Cómo deciden las comunidades, quién opina qué y por qué.",
+    "orden": 3,
+    "desbloqueadoAlInicio": false
+  },
+  {
+    "id": "economia-desarrollo",
+    "titulo": "Expediente Economía",
+    "descripcion": "Inflación, empleo, producción y sus efectos en la vida diaria.",
+    "orden": 4,
+    "desbloqueadoAlInicio": false
+  }
+]

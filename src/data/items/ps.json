@@ -1,0 +1,97 @@
+[
+  {
+    "id": "PS-D1-001",
+    "competencia": "PS",
+    "dificultad": 1,
+    "expediente": "constitucion-1991",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "texto",
+      "titulo": "Constitución Política de Colombia, artículo 1",
+      "contenido": "Colombia es un Estado social de derecho, organizado en forma de República unitaria, descentralizada, con autonomía de sus entidades territoriales, democrática, participativa y pluralista, fundada en el respeto de la dignidad humana, en el trabajo y la solidaridad de las personas que la integran y en la prevalencia del interés general.",
+      "datos": null,
+      "imagen": null,
+      "referencia": "Constitución Política de Colombia (1991), art. 1"
+    },
+    "enunciado": "El municipio de Yacuanquer elige a su propio alcalde y decide en qué invertir parte de sus recursos. ¿Qué característica del artículo explica esta situación?",
+    "opciones": [
+      { "id": "A", "texto": "La autonomía de las entidades territoriales", "porQueNo": null },
+      { "id": "B", "texto": "La prevalencia del interés general", "porQueNo": "No: el interés general significa que el bien de todos pesa más que el de un particular; no habla de que los municipios se gobiernen." },
+      { "id": "C", "texto": "La organización como República unitaria", "porQueNo": "No: “unitaria” quiere decir que hay una sola Constitución y un solo Congreso para todo el país; la capacidad del municipio de decidir viene de otra característica." },
+      { "id": "D", "texto": "El carácter pluralista del Estado", "porQueNo": "No: pluralista se refiere a que se reconocen y respetan distintas ideas, culturas y formas de vida." }
+    ],
+    "correcta": "A",
+    "explicacion": "La autonomía de las entidades territoriales permite que departamentos y municipios elijan a sus autoridades y administren sus recursos dentro de los límites de la Constitución y la ley.",
+    "pistas": [
+      "Pista 1: el artículo es una lista de características. Busca la que menciona a las partes del territorio (departamentos, municipios).",
+      "Pista 2: pregúntate qué palabra del artículo significa “poder decidir por sí mismo”."
+    ],
+    "validadoPorDocente": false
+  },
+  {
+    "id": "PS-D2-001",
+    "competencia": "PS",
+    "dificultad": 2,
+    "expediente": "constitucion-1991",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "texto",
+      "titulo": "El caso de doña Marta",
+      "contenido": "Doña Marta, campesina de una vereda de Yacuanquer, necesita una cirugía urgente. Su EPS lleva dos meses negando la autorización y su salud empeora.",
+      "datos": null,
+      "imagen": null,
+      "referencia": "Elaboración propia con fines educativos"
+    },
+    "enunciado": "¿Qué mecanismo de la Constitución de 1991 le permite pedir a un juez la protección inmediata de su derecho fundamental?",
+    "opciones": [
+      { "id": "A", "texto": "Acción popular", "porQueNo": "No: protege derechos colectivos, como el ambiente o el espacio público." },
+      { "id": "B", "texto": "Acción de tutela", "porQueNo": null },
+      { "id": "C", "texto": "Acción de cumplimiento", "porQueNo": "No: sirve para exigir que una autoridad cumpla una ley o un acto administrativo." },
+      { "id": "D", "texto": "Revocatoria del mandato", "porQueNo": "No: es un mecanismo de participación para retirar a un gobernante elegido." }
+    ],
+    "correcta": "B",
+    "explicacion": "La tutela (artículo 86) protege derechos fundamentales de forma inmediata cuando son vulnerados o amenazados; la salud se ha protegido por esta vía cuando está en riesgo la vida o la dignidad.",
+    "pistas": [
+      "Pista 1: fíjate en dos palabras del enunciado: “inmediata” y “fundamental”. El mecanismo correcto cumple ambas.",
+      "Pista 2: ¿el derecho en riesgo es de toda una comunidad o de una sola persona?"
+    ],
+    "validadoPorDocente": false
+  },
+  {
+    "id": "PS-D3-001",
+    "competencia": "PS",
+    "dificultad": 3,
+    "expediente": "economia-desarrollo",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "grafica",
+      "titulo": "Inflación anual y tasa de interés del Banco de la República (diciembre de cada año)",
+      "contenido": null,
+      "datos": {
+        "forma": "lineas",
+        "etiquetas": ["2021", "2022", "2023"],
+        "series": [
+          { "nombre": "Inflación anual", "valores": [5.6, 13.1, 9.3] },
+          { "nombre": "Tasa de interés de política monetaria", "valores": [3.0, 12.0, 13.0] }
+        ],
+        "unidad": "%"
+      },
+      "imagen": null,
+      "referencia": "Datos aproximados con base en DANE y Banco de la República, con fines educativos"
+    },
+    "enunciado": "Según la Constitución, el Banco de la República debe velar por la capacidad adquisitiva de la moneda. ¿Qué explica mejor el comportamiento de la tasa de interés en la gráfica?",
+    "opciones": [
+      { "id": "A", "texto": "El Banco subió la tasa para aumentar el gasto público del Gobierno", "porQueNo": "No: el gasto público lo deciden el Gobierno y el Congreso con el presupuesto, no el Banco de la República." },
+      { "id": "B", "texto": "La inflación subió porque el Banco subió primero la tasa de interés", "porQueNo": "No: subir la tasa encarece el crédito y reduce el consumo, lo que tiende a bajar la inflación, no a subirla. Además, la tasa sube después de que la inflación ya venía alta." },
+      { "id": "C", "texto": "El Banco subió la tasa para encarecer el crédito, frenar el consumo y controlar la subida de precios", "porQueNo": null },
+      { "id": "D", "texto": "El Banco siguió una orden del presidente para subir la tasa", "porQueNo": "No: la Constitución le da autonomía al Banco de la República; su Junta Directiva decide la tasa sin recibir órdenes del Gobierno." }
+    ],
+    "correcta": "C",
+    "explicacion": "Cuando los precios suben mucho (inflación), el Banco de la República sube su tasa de interés: los préstamos se vuelven más caros, la gente y las empresas gastan menos y eso ayuda a que los precios dejen de subir tan rápido. Así cumple su función de proteger el poder de compra del dinero.",
+    "pistas": [
+      "Pista 1: compara las dos líneas año por año. ¿Cuál se mueve primero y cuál responde después?",
+      "Pista 2: piensa qué pasa con tu decisión de pedir un préstamo si los intereses suben mucho."
+    ],
+    "validadoPorDocente": false
+  }
+]

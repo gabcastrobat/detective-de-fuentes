@@ -1,0 +1,101 @@
+[
+  {
+    "id": "PRS-D1-001",
+    "competencia": "PRS",
+    "dificultad": 1,
+    "expediente": "territorio-ambiente",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "linea_tiempo",
+      "titulo": "La nueva vía de la vereda",
+      "contenido": null,
+      "datos": [
+        { "fecha": "2018", "evento": "Se pavimenta la vía entre la vereda y el casco urbano." },
+        { "fecha": "2019", "evento": "El viaje al pueblo pasa de 3 horas a 40 minutos." },
+        { "fecha": "2020", "evento": "Más familias llevan productos frescos al mercado del pueblo." },
+        { "fecha": "2021", "evento": "Aumentan los ingresos de las familias productoras." }
+      ],
+      "imagen": null,
+      "referencia": "Situación ficticia con fines educativos"
+    },
+    "enunciado": "¿Qué relación muestra mejor la línea de tiempo?",
+    "opciones": [
+      { "id": "A", "texto": "Los ingresos subieron por un cambio en el clima", "porQueNo": "No: la fuente no menciona el clima." },
+      { "id": "B", "texto": "La vía se construyó porque los ingresos ya habían subido", "porQueNo": "No: invierte el orden; la vía (2018) aparece antes que el aumento de ingresos (2021)." },
+      { "id": "C", "texto": "Una mejora en la infraestructura facilitó vender los productos, y eso se relaciona con más ingresos", "porQueNo": null },
+      { "id": "D", "texto": "La vía solo tuvo efectos ambientales en la vereda", "porQueNo": "No: la fuente solo muestra efectos en el transporte, el comercio y los ingresos." }
+    ],
+    "correcta": "C",
+    "explicacion": "Los eventos forman una cadena: la vía reduce el tiempo de viaje, eso facilita llevar productos al mercado y eso se relaciona con mayores ingresos.",
+    "pistas": [
+      "Pista 1: lee los eventos en orden y conecta cada uno con el siguiente usando “por eso…”.",
+      "Pista 2: descarta las opciones que hablan de cosas que no aparecen en la fuente."
+    ],
+    "validadoPorDocente": false
+  },
+  {
+    "id": "PRS-D2-001",
+    "competencia": "PRS",
+    "dificultad": 2,
+    "expediente": "territorio-ambiente",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "tabla",
+      "titulo": "Uso del suelo en el municipio X",
+      "contenido": null,
+      "datos": {
+        "columnas": ["Año", "Hectáreas de bosque", "Hectáreas de potreros para ganado"],
+        "filas": [
+          ["2010", "5.000", "2.000"],
+          ["2015", "4.200", "2.700"],
+          ["2020", "3.500", "3.400"]
+        ]
+      },
+      "imagen": null,
+      "referencia": "Datos ilustrativos con fines educativos"
+    },
+    "enunciado": "¿Cuál es la conclusión que mejor se apoya en la tabla?",
+    "opciones": [
+      { "id": "A", "texto": "La ganadería es la única causa de la pérdida de bosque", "porQueNo": "No: la tabla muestra que ambas cosas cambian juntas, pero no prueba que sea la única causa." },
+      { "id": "B", "texto": "A medida que disminuye el bosque, aumentan los potreros, lo que sugiere una relación entre ambos cambios", "porQueNo": null },
+      { "id": "C", "texto": "En 2025 el bosque habrá desaparecido", "porQueNo": "No: la tabla no permite predecir eso con certeza." },
+      { "id": "D", "texto": "El número de habitantes del municipio aumentó", "porQueNo": "No: la tabla no tiene datos de población." }
+    ],
+    "correcta": "B",
+    "explicacion": "Entre 2010 y 2020 el bosque bajó 1.500 hectáreas y los potreros subieron 1.400. Los datos sugieren una relación, pero no prueban que sea la única causa: por eso la conclusión prudente es la B.",
+    "pistas": [
+      "Pista 1: calcula cuánto cambió cada columna entre 2010 y 2020.",
+      "Pista 2: desconfía de las opciones con palabras absolutas como “única” o que hablan de datos que la tabla no tiene."
+    ],
+    "validadoPorDocente": false
+  },
+  {
+    "id": "PRS-D3-001",
+    "competencia": "PRS",
+    "dificultad": 3,
+    "expediente": "economia-desarrollo",
+    "estandarMEN": "",
+    "fuente": {
+      "tipo": "texto",
+      "titulo": "La veda en el puerto",
+      "contenido": "En un municipio de la costa pacífica, la autoridad ambiental prohibió pescar durante tres meses al año para que los peces se reproduzcan. Desde entonces, la cantidad de peces ha empezado a recuperarse. Sin embargo, los pescadores artesanales dicen que en esos meses no tienen con qué sostener a sus familias y algunos siguen pescando a escondidas.",
+      "datos": null,
+      "imagen": null,
+      "referencia": "Situación ficticia con fines educativos"
+    },
+    "enunciado": "¿Qué medida atiende a la vez la dimensión ambiental y la económica del problema?",
+    "opciones": [
+      { "id": "A", "texto": "Eliminar la veda para que los pescadores trabajen todo el año", "porQueNo": "No: resuelve el ingreso a corto plazo, pero ignora la dimensión ambiental y, con menos peces, a largo plazo también afecta a los pescadores." },
+      { "id": "B", "texto": "Mantener la veda y apoyar a los pescadores con ingresos o empleo temporal durante esos meses", "porQueNo": null },
+      { "id": "C", "texto": "Mantener la veda y aumentar las multas a quienes pesquen", "porQueNo": "No: atiende lo ambiental, pero no resuelve la falta de ingresos que lleva a pescar a escondidas." },
+      { "id": "D", "texto": "Pedir a los pescadores que se muden a la ciudad", "porQueNo": "No: no atiende lo ambiental y desconoce la dimensión cultural de la pesca artesanal como forma de vida." }
+    ],
+    "correcta": "B",
+    "explicacion": "El texto muestra dos dimensiones en tensión: la recuperación de los peces (ambiental) y el sustento de las familias (económica). Solo la opción B conserva la veda y a la vez responde a la causa de que algunos pesquen a escondidas.",
+    "pistas": [
+      "Pista 1: subraya en el texto un efecto positivo y un problema. ¿A qué dimensión pertenece cada uno?",
+      "Pista 2: una buena medida debe resolver el problema sin perder el efecto positivo."
+    ],
+    "validadoPorDocente": false
+  }
+]
