@@ -90,3 +90,7 @@ Las 6 fases del SPEC están implementadas, con 183 pruebas automáticas. Antes d
 - [ ] Que un docente de sociales revise los 9 ítems de ejemplo y que el equipo amplíe el banco (con solo 9 ítems las preguntas se repiten pronto).
 - [ ] Probar la instalación en un celular Android real y su uso en modo avión.
 - [ ] Definir el manejo de datos con la institución (autorización de las familias, quién administra el servidor, tiempo de conservación).
+
+## Licencia
+
+Código bajo licencia [MIT](LICENSE): se puede usar, copiar, modificar y distribuir, conservando el aviso de copyright.
